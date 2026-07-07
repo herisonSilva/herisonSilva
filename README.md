@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**herisonSilva/herisonSilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou graduado em **Análise e Desenvolvimento de Sistemas** pela Estácio e atualmente atuo na área de TI, com experiência em infraestrutura, suporte e redes.
 
-Here are some ideas to get you started:
+Nos últimos meses venho direcionando meus estudos para **Análise de Dados**, desenvolvendo projetos práticos com dados reais para aplicar conhecimentos em programação, banco de dados e visualização de informações.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+* Python
+* SQL (MySQL)
+* Power BI
+* Excel
+* Git & GitHub
+
+## Atualmente
+
+* 📊 Desenvolvendo projetos de análise de dados para portfólio.
+* 📚 Aprofundando conhecimentos em SQL e Python.
+* 📈 Evoluindo em visualização de dados e criação de dashboards.
+* 🚀 Em transição para atuar como Analista de Dados.
+
+Sempre busco aprender novas tecnologias e transformar dados em informações que apoiem a tomada de decisões.
